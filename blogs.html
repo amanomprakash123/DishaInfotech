@@ -10,9 +10,9 @@
         content="Disha Infotech Solutions helps businesses build better digital products, automate operations and modernize technology with an experienced senior-led team.">
 
   <meta name="keywords"
-        content="Disha Infotech, software development, web development, mobile apps, cloud, AI, cybersecurity, IT consulting, Nagpur">
+        content="Disha Infotech, software development, web development, mobile apps, AI, digital marketing, IT training, Nagpur">
 
-  <meta name="theme-color" content="#07111f">
+  <meta name="theme-color" content="#0b0d14">
 
   <link rel="stylesheet" href="styles_updated.css">
   <link rel="stylesheet" href="blogs-additions.css">
@@ -52,18 +52,32 @@
         <a href="courses.html">Courses</a>
         <a href="contact.html">Contact</a>
       </nav>
+      <button
+        id="menuToggle"
+        class="mobile-toggle"
+        type="button"
+        aria-label="Toggle Navigation"
+        aria-expanded="false"
+        aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
 
     </div>
   </header>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
 
   <div class="mobile-menu" id="mobileMenu">
     <a href="index.html">Home</a>
     <a href="services.html">Services</a>
     <a href="about-us.html">About Us</a>
-    <a class="active" href="blogs.html">Blogs</a>
+    <a class="active" href="blogs.html">Blogs</a> 
     <a href="courses.html">Courses</a>
     <a href="contact.html">Contact</a>
-    <a class="mobile-btn" href="contact.html">Talk to Our Team</a>
+    <!-- <a class="mobile-btn" href="contact.html">Talk to Our Team</a> -->
   </div>
 
   <a class="whatsapp-btn" href="https://wa.me/919422590166" target="_blank" rel="noreferrer noopener" aria-label="Chat on WhatsApp">
@@ -80,7 +94,8 @@
   <div class="blogs-hero-grid"></div>
 
   <div class="container">
-    
+
+      <span class="blogs-eyebrow"><span></span> Insights &amp; Ideas</span>
 
       <h1>
         Thoughtful technology stories
@@ -130,8 +145,16 @@
           <p>
             From website transformation to cloud setup and custom software,
             Disha Infotech delivers practical technology solutions that support
-            growth without complexity.
+            growth without complexity. We start by mapping your existing
+            workflows, then design systems that remove manual bottlenecks —
+            from customer onboarding to internal reporting — so your team
+            spends less time on repetitive tasks and more time on the work
+            that actually grows the business.
           </p>
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-user"></i> Disha Infotech Team</span>
+            <span><i class="fa-regular fa-clock"></i> 6 min read</span>
+          </div>
 
           <a href="contact.html" class="blog-card-link">
             Discuss your requirement <i class="fa-solid fa-arrow-right"></i>
@@ -149,22 +172,45 @@
           <p>
             Explore the key forces reshaping IT in 2026, including AI adoption,
             cybersecurity priorities, and the rising value of cloud-first operations.
+            We also look at what these shifts mean practically for small and
+            mid-sized businesses — which trends deserve budget now, which can
+            wait, and how to avoid over-investing in tools your team isn't
+            ready to use yet.
           </p>
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-user"></i> Disha Infotech Team</span>
+            <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+          </div>
+
+          <a href="contact.html" class="blog-card-link">
+            Discuss your requirement <i class="fa-solid fa-arrow-right"></i>
+          </a>
         </article>
 
         <article class="blog-card">
           <div class="blog-card-top">
-            <span class="blog-category">Security</span>
+            <span class="blog-category">Software Engineering</span>
             <span class="blog-date">Guide</span>
           </div>
 
-          <img class="blog-image" src="images/cyber-security.svg" alt="Cybersecurity strategy and digital protection">
-          <h3>Why Cybersecurity Is No Longer Optional for Growing Companies</h3>
+          <img class="blog-image" src="images/cyber-security.svg" alt="Software architecture and digital solutions">
+          <h3>The Role of Custom Software in Scaling Your Business Operations</h3>
           <p>
-            Learn how modern companies are strengthening their digital
-            foundation with better security practices, monitoring, and business
-            continuity planning.
+            Learn how modern companies are using custom business applications
+            to eliminate manual bottlenecks, reduce errors, and accelerate growth.
+            Off-the-shelf tools work well until your business outgrows them —
+            this guide walks through the signs that indicate it's time to invest
+            in a purpose-built system, and what a realistic build timeline and
+            budget actually look like.
           </p>
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-user"></i> Disha Infotech Team</span>
+            <span><i class="fa-regular fa-clock"></i> 7 min read</span>
+          </div>
+
+          <a href="contact.html" class="blog-card-link">
+            Discuss your requirement <i class="fa-solid fa-arrow-right"></i>
+          </a>
         </article>
 
       </div>
@@ -181,6 +227,14 @@
             Technology is no longer a support function; it is central to how
             brands grow, communicate, and operate. A strong digital partner
             helps businesses move faster while reducing risk.
+          </p>
+          <p>
+            The right partner does more than write code — they understand
+            your industry constraints, help you prioritize what to build
+            first, and stay involved after launch so the system keeps
+            working as your business changes. That ongoing relationship is
+            often the difference between software that gets used and
+            software that gets abandoned within a year.
           </p>
 
           <ul>
@@ -202,7 +256,9 @@
           </p>
           <p>
             Disha Infotech is committed to making these trends actionable for
-            companies that want to move with confidence.
+            companies that want to move with confidence — not by chasing
+            every new tool, but by choosing the two or three that genuinely
+            move the needle for your specific business and industry.
           </p>
         </article>
       </div>
@@ -251,7 +307,7 @@
     <div class="footer-socials">
       <a href="https://www.linkedin.com/company/dishainfotech.nagpur/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://www.instagram.com/dishainfotech.nagpur/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="mailto:dishainfotech.nagpu@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="mailto:dishainfotech.nagpur@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       <a href="https://wa.me/919422590166" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
     </div>
   </div>
@@ -270,12 +326,14 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms & Condition</a>
     <a href="disclaimer.html">Disclaimer</a>
+    <a href="refund-cancellation.html">Refund & Cancellation</a>
+    <a href="shipping-delivery.html">Shipping & Delivery</a>
   </div>
   <div class="footer-column">
     <h3>Get in touch</h3>
-    <a href="mailto:dishainfotech.nagpu@gmail.com">dishainfotech.nagpu@gmail.com</a>
+    <a href="mailto:dishainfotech.nagpur@gmail.com">dishainfotech.nagpur@gmail.com</a>
     <a href="tel:+919422590166">+91 94225 90166</a>
-    <span>Ramna Maruti Mandir Road, Nagpur</span>
+    <span>Ramna Maruti Mandir Road, Pawansut Nagar, Nagpur - 440009</span>
   </div>
 
 </div>

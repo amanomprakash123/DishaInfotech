@@ -10,12 +10,14 @@
         content="Disha Infotech Solutions helps businesses build better digital products, automate operations and modernize technology with an experienced senior-led team.">
 
   <meta name="keywords"
-        content="Disha Infotech, software development, web development, mobile apps, cloud, AI, cybersecurity, IT consulting, Nagpur">
+        content="Disha Infotech, software development, web development, mobile apps, AI, digital marketing, IT training, Nagpur">
 
-  <meta name="theme-color" content="#07111f">
+  <meta name="theme-color" content="#0b0d14">
 
   <link rel="stylesheet" href="styles_updated.css">
+  <link rel="stylesheet" href="blogs-additions.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="about-us-additions.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,16 +52,30 @@
         <a class="active" href="courses.html">Courses</a>
         <a href="contact.html">Contact</a>
       </nav>
+      <button
+        id="menuToggle"
+        class="mobile-toggle"
+        type="button"
+        aria-label="Toggle Navigation"
+        aria-expanded="false"
+        aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
 
     </div>
   </header>
 
+  <div class="menu-overlay" id="menuOverlay"></div>
+
   <div class="mobile-menu" id="mobileMenu">
     <a href="index.html">Home</a>
     <a href="services.html">Services</a>
-    <a href="courses.html">Courses</a>
     <a href="about-us.html">About Us</a>
     <a href="blogs.html">Blogs</a>
+    <a class="active" href="courses.html">Courses</a>
     <a href="contact.html">Contact</a>
   </div>
 
@@ -79,6 +95,8 @@
 
   <div class="container">
     <div class="courses-hero-copy">
+
+      <span class="courses-eyebrow"><span></span> Practical, job-ready training</span>
 
       <h1>
         Learn practical skills
@@ -130,130 +148,390 @@
     </div>
   </section>
 
+<style>
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Tablet: 2 columns */
+@media (max-width: 900px) {
+  .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: 1 column */
+@media (max-width: 600px) {
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
   <section class="page-section" id="courses">
-    <div class="container">
-      <div class="courses-section-heading">
-        <div>
-          <span class="section-kicker">Courses &amp; fees</span>
-          <h2>Engineering classes designed for real results</h2>
-        </div>
-        <p>Pick your program, review the fees and start your training journey with clear guidance.</p>
+  <div class="container">
+    <div class="courses-section-heading">
+      <div>
+        <span class="section-kicker">Courses &amp; fees</span>
+        <h2>Engineering classes designed for real results</h2>
       </div>
-
-      <div class="courses-grid">
-        <article class="course-card">
-          <div class="course-card-top">
-            <span class="course-index">01</span>
-            <div class="course-icon"><i class="fa-solid fa-code"></i></div>
-          </div>
-
-          <span class="course-level">Full Stack</span>
-          <h3>Web Development Bootcamp</h3>
-          <p>
-            HTML, CSS, JavaScript, React, Node.js, Express, MongoDB and
-            deployment with real projects.
-          </p>
-
-          <div class="course-highlights">
-            <div><i class="fa-solid fa-check"></i><span>Practical coding exercises</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Project-based learning</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Industry-ready workflow</span></div>
-          </div>
-
-          <div class="course-price">₹14,999</div>
-          <div class="course-meta">
-            <span><i class="fa-solid fa-clock"></i> Flexible batches</span>
-            <span><i class="fa-solid fa-user-graduate"></i> Beginner to advanced</span>
-          </div>
-
-          <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="14999" data-course="Web Development Bootcamp">
-            Enroll now <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </article>
-
-        <article class="course-card">
-          <div class="course-card-top">
-            <span class="course-index">02</span>
-            <div class="course-icon"><i class="fa-solid fa-cloud"></i></div>
-          </div>
-
-          <span class="course-level">Cloud &amp; DevOps</span>
-          <h3>Cloud Automation Program</h3>
-          <p>AWS, Azure, Docker, Kubernetes, CI/CD, Linux, GitHub and infrastructure automation.</p>
-
-          <div class="course-highlights">
-            <div><i class="fa-solid fa-check"></i><span>Cloud fundamentals and deployment</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Automation and tooling</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Hands-on environment practice</span></div>
-          </div>
-
-          <div class="course-price">₹16,999</div>
-          <div class="course-meta">
-            <span><i class="fa-solid fa-clock"></i> Mentor support</span>
-            <span><i class="fa-solid fa-server"></i> DevOps focused</span>
-          </div>
-
-          <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="16999" data-course="Cloud Automation Program">
-            Enroll now <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </article>
-
-        <article class="course-card">
-          <div class="course-card-top">
-            <span class="course-index">03</span>
-            <div class="course-icon"><i class="fa-solid fa-shield-halved"></i></div>
-          </div>
-
-          <span class="course-level">Cybersecurity</span>
-          <h3>Security &amp; Ethical Hacking</h3>
-          <p>Network security, penetration testing, vulnerability analysis and enterprise-grade protection skills.</p>
-
-          <div class="course-highlights">
-            <div><i class="fa-solid fa-check"></i><span>Security concepts and tools</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Ethical approach to testing</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Risk-awareness for businesses</span></div>
-          </div>
-
-          <div class="course-price">₹13,499</div>
-          <div class="course-meta">
-            <span><i class="fa-solid fa-shield"></i> Security track</span>
-            <span><i class="fa-solid fa-laptop"></i> Practical labs</span>
-          </div>
-
-          <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="13499" data-course="Security & Ethical Hacking">
-            Enroll now <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </article>
-
-        <article class="course-card">
-          <div class="course-card-top">
-            <span class="course-index">04</span>
-            <div class="course-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-          </div>
-
-          <span class="course-level">AI &amp; Automation</span>
-          <h3>Artificial Intelligence Program</h3>
-          <p>Python, machine learning, prompt engineering, generative AI, automation and real-world application design.</p>
-
-          <div class="course-highlights">
-            <div><i class="fa-solid fa-check"></i><span>AI concepts simplified for practice</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Automation and productivity use cases</span></div>
-            <div><i class="fa-solid fa-check"></i><span>Real implementation examples</span></div>
-          </div>
-
-          <div class="course-price">₹15,499</div>
-          <div class="course-meta">
-            <span><i class="fa-solid fa-brain"></i> AI focused</span>
-            <span><i class="fa-solid fa-bolt"></i> Modern tools</span>
-          </div>
-
-          <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="15499" data-course="Artificial Intelligence Program">
-            Enroll now <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </article>
-      </div>
+      <p>Pick your program, review the fees and start your training journey with clear guidance.</p>
     </div>
-  </section>
+ 
+    <!-- 3-column grid: if your CSS defines .courses-grid columns elsewhere,
+         update grid-template-columns there to repeat(3, 1fr).
+         The inline style below is a safe override in case that class
+         isn't already set to 3 columns. -->
+    <div class="courses-grid" >
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">01</span>
+          <div class="course-icon"><i class="fa-solid fa-code"></i></div>
+        </div>
+ 
+        <span class="course-level">Full Stack</span>
+        <h3>Web Development Bootcamp</h3>
+        <p>
+          HTML, CSS, JavaScript, React, Node.js, Express, MongoDB and
+          deployment with real projects.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Practical coding exercises</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Project-based learning</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Industry-ready workflow</span></div>
+        </div>
+ 
+        <div class="course-price">₹6,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 3 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Beginners & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="6999" data-course="Web Development Bootcamp">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">02</span>
+          <div class="course-icon"><i class="fa-solid fa-terminal"></i></div>
+        </div>
+ 
+        <span class="course-level">Programming</span>
+        <h3>Programming Languages Mastery (C / C++ / Java / Python)</h3>
+        <p>
+          Beginner to advanced programming path covering core logic,
+          OOP concepts, data structures, and real coding practice across
+          C, C++, Java and Python.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Strong programming fundamentals</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Data structures & OOP concepts</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Beginner to advanced roadmap</span></div>
+        </div>
+ 
+        <div class="course-price">₹8,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 3 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Beginners & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="8999" data-course="Programming Languages Mastery">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">03</span>
+          <div class="course-icon"><i class="fa-solid fa-bug"></i></div>
+        </div>
+ 
+        <span class="course-level">QA & Testing</span>
+        <h3>Software Testing (Manual & Automation)</h3>
+        <p>
+          SDLC, STLC, manual testing, test cases, Selenium with Java,
+          TestNG, Jenkins, JIRA and API testing with Postman.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Manual & automation testing</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Real defect tracking with JIRA</span></div>
+          <div><i class="fa-solid fa-check"></i><span>CI/CD basics with Jenkins</span></div>
+        </div>
+ 
+        <div class="course-price">₹7,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 2 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Beginners & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="7999" data-course="Software Testing (Manual & Automation)">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">04</span>
+          <div class="course-icon"><i class="fa-solid fa-server"></i></div>
+        </div>
+ 
+        <span class="course-level">Linux Administration</span>
+        <h3>RHCSA</h3>
+        <p>
+          Linux architecture, file systems, user administration, LVM,
+          networking, SELinux, firewall, NFS, Apache and Samba servers.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Core Linux administration skills</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Storage & volume management</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Real server configuration practice</span></div>
+        </div>
+ 
+        <div class="course-price">₹22,500</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 2 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-tie"></i> For IT Professionals</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="22500" data-course="RHCSA">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">05</span>
+          <div class="course-icon"><i class="fa-solid fa-gears"></i></div>
+        </div>
+ 
+        <span class="course-level">Automation</span>
+        <h3>RHCE</h3>
+        <p>
+          Ansible deployment, playbooks, roles, variables & facts,
+          task control and automating Linux administration tasks.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Ansible automation fundamentals</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Playbook & role-based projects</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Enterprise task automation</span></div>
+        </div>
+ 
+        <div class="course-price">₹12,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 1.5 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-tie"></i> For IT Professionals</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="12999" data-course="RHCE">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">06</span>
+          <div class="course-icon"><i class="fa-solid fa-network-wired"></i></div>
+        </div>
+ 
+        <span class="course-level">Networking</span>
+        <h3>CCNA</h3>
+        <p>
+          Network fundamentals, OSI/TCP-IP models, IP addressing & subnetting,
+          routing protocols, VLANs, WLC and IPv6 configuration.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Router & switch configuration</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Routing protocols: RIP, OSPF, EIGRP</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Hands-on lab practice</span></div>
+        </div>
+ 
+        <div class="course-price">₹17,500</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 2 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-tie"></i> For IT Professionals</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="17500" data-course="CCNA">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">07</span>
+          <div class="course-icon"><i class="fa-solid fa-microchip"></i></div>
+        </div>
+ 
+        <span class="course-level">IT Support</span>
+        <h3>Hardware & Network</h3>
+        <p>
+          Motherboard components, RAM & hard drive installation, OS installation,
+          driver setup, cabinet assembling and network troubleshooting.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Complete PC assembling practice</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Hardware & OS troubleshooting</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Networking device basics</span></div>
+        </div>
+ 
+        <div class="course-price">₹10,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 1.5 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Beginners & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="10999" data-course="Hardware & Network">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">08</span>
+          <div class="course-icon"><i class="fa-solid fa-bullhorn"></i></div>
+        </div>
+ 
+        <span class="course-level">Marketing</span>
+        <h3>Digital Marketing & SEO</h3>
+        <p>
+          SEO fundamentals, on-page optimization, Google Search Console
+          & Analytics, content & social media strategy, growth analysis.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Live marketing campaigns</span></div>
+          <div><i class="fa-solid fa-check"></i><span>SEO & growth reports</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Real website performance projects</span></div>
+        </div>
+ 
+        <div class="course-price">₹6,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 2 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Beginners & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="6999" data-course="Digital Marketing & SEO">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">09</span>
+          <div class="course-icon"><i class="fa-solid fa-laptop-code"></i></div>
+        </div>
+ 
+        <span class="course-level">Development</span>
+        <h3>Software Development Program</h3>
+        <p>
+          Core programming concepts, application development workflow,
+          version control, database integration and deployment practices.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Hands-on coding projects</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Version control with Git & GitHub</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Industry-ready workflow</span></div>
+        </div>
+ 
+        <div class="course-price">₹10,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 3 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Beginners & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="10999" data-course="Software Development Program">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">10</span>
+          <div class="course-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        </div>
+ 
+        <span class="course-level">Mobile Development</span>
+        <h3>Android App Development</h3>
+        <p>
+          Kotlin, modern Android architecture, Jetpack Compose, Material 3 UI,
+          Firebase integration and Play Store-ready app builds.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>3+ complete Android applications</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Firebase Auth, DB & notifications</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Published / test-ready apps</span></div>
+        </div>
+ 
+        <div class="course-price">₹9,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 2.5 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Developers & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="9999" data-course="Android App Development">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+      <article class="course-card">
+        <div class="course-card-top">
+          <span class="course-index">11</span>
+          <div class="course-icon"><i class="fa-solid fa-chart-line"></i></div>
+        </div>
+ 
+        <span class="course-level">Analytics</span>
+        <h3>Data Analyst</h3>
+        <p>
+          Excel for reporting, SQL for querying, Python (Pandas, NumPy)
+          for data processing, visualization, dashboards & business insights.
+        </p>
+ 
+        <div class="course-highlights">
+          <div><i class="fa-solid fa-check"></i><span>Real analytics projects</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Professional dashboards</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Certificate + analyst portfolio</span></div>
+        </div>
+ 
+        <div class="course-price">₹7,999</div>
+        <div class="course-meta">
+          <span><i class="fa-solid fa-clock"></i> 2 Months Duration</span>
+          <span><i class="fa-solid fa-certificate"></i> Certificate Included</span>
+          <span><i class="fa-solid fa-user-graduate"></i> For Beginners & Students</span>
+        </div>
+ 
+        <a href="javascript:void(0)" class="course-enroll-btn razorpay-btn" data-amount="7999" data-course="Data Analyst">
+          Enroll now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </article>
+ 
+    </div>
+  </div>
+</section>
+ 
 
   <section class="courses-benefits">
     <div class="container benefits-layout">
@@ -325,13 +603,13 @@
         </article>
 
         <article class="faq-item">
-          <h3>Can training be customized?</h3>
-          <p>Yes. We can tailor content, schedule and focus areas for specific learning goals or team needs.</p>
+          <h3>What is the enrollment process?</h3>
+          <p>You can enroll by selecting a course above and completing the payment online, or by contacting our admission team for guidance before enrolling.</p>
         </article>
 
         <article class="faq-item">
-          <h3>How do I get started?</h3>
-          <p>Choose a course, click the payment or inquiry option, or contact us for batch and mentoring guidance.</p>
+          <h3>What is the refund policy?</h3>
+          <p>Please refer to our <a href="refund-cancellation.html" style="color: #6d28d9; text-decoration: underline;">Refund & Cancellation Policy</a> for detailed terms regarding course fee refunds before or after batches start.</p>
         </article>
       </div>
     </div>
@@ -377,7 +655,7 @@
     <div class="footer-socials">
       <a href="https://www.linkedin.com/company/dishainfotech.nagpur/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://www.instagram.com/dishainfotech.nagpur/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="mailto:dishainfotech.nagpu@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="mailto:dishainfotech.nagpur@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       <a href="https://wa.me/919422590166" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
     </div>
   </div>
@@ -396,12 +674,14 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms & Condition</a>
     <a href="disclaimer.html">Disclaimer</a>
+    <a href="refund-cancellation.html">Refund & Cancellation</a>
+    <a href="shipping-delivery.html">Shipping & Delivery</a>
   </div>
   <div class="footer-column">
     <h3>Get in touch</h3>
-    <a href="mailto:dishainfotech.nagpu@gmail.com">dishainfotech.nagpu@gmail.com</a>
+    <a href="mailto:dishainfotech.nagpur@gmail.com">dishainfotech.nagpur@gmail.com</a>
     <a href="tel:+919422590166">+91 94225 90166</a>
-    <span>Ramna Maruti Mandir Road, Nagpur</span>
+    <span>Ramna Maruti Mandir Road, Pawansut Nagar, Nagpur - 440009</span>
   </div>
 
 </div>
@@ -429,7 +709,7 @@
         const course = this.dataset.course;
 
         const options = {
-          key: "rzp_test_THKa8jUiGbwlyT",
+          key: "rzp_live_TMx384cUcmj6Sm",
           amount: amount * 100,
           currency: "INR",
           name: "Disha Infotech Solutions",
@@ -445,7 +725,7 @@
             }
           },
           theme: {
-            color: "#2463ff"
+            color: "#6d28d9"
           }
         };
 

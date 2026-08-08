@@ -7,12 +7,12 @@
   <title>Disha Infotech Solutions | Experienced Technology. Modern Solutions.</title>
 
   <meta name="description"
-        content="Disha Infotech Solutions helps businesses build better digital products, automate operations and modernize technology with an experienced senior-led team.">
+        content="Disha Infotech Solutions provides professional website development, custom software, AI solutions, and IT training for growing businesses.">
 
   <meta name="keywords"
-        content="Disha Infotech, software development, web development, mobile apps, cloud, AI, cybersecurity, IT consulting, Nagpur">
+        content="Disha Infotech, software development, web development, mobile apps, AI, digital marketing, IT training, Nagpur">
 
-  <meta name="theme-color" content="#07111f">
+  <meta name="theme-color" content="#0b0d14">
 
   <link rel="stylesheet" href="styles_updated.css">
   <link rel="stylesheet" href="styles.css">
@@ -34,6 +34,7 @@
   <header class="header">
     <div class="container header-content">
 
+      <!-- Logo -->
       <a href="index.html" class="logo">
         <img src="images/disha_logo.png" alt="Disha Infotech Solutions Logo">
         <div class="logo-text">
@@ -42,7 +43,8 @@
         </div>
       </a>
 
-      <nav class="nav-menu" aria-label="Primary navigation">
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" aria-label="Primary Navigation">
         <a class="active" href="index.html">Home</a>
         <a href="services.html">Services</a>
         <a href="about-us.html">About Us</a>
@@ -51,125 +53,201 @@
         <a href="contact.html">Contact</a>
       </nav>
 
+      <!-- Mobile Menu Button -->
+      <button
+        id="menuToggle"
+        class="mobile-toggle"
+        type="button"
+        aria-label="Toggle Navigation"
+        aria-expanded="false"
+        aria-controls="mobileMenu">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+
     </div>
   </header>
 
-  <!-- ==================== MOBILE MENU ==================== -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html">Home</a>
+  <!-- Mobile Overlay -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+
+    <a class="active" href="index.html">Home</a>
     <a href="services.html">Services</a>
-    <a href="about-us.html">About Us</a>
+    <a href="about-us.html">About Us</a> 
     <a href="blogs.html">Blogs</a>
     <a href="courses.html">Courses</a>
     <a href="contact.html">Contact</a>
-  </div>
 
-  <!-- Floating actions -->
-  <a class="whatsapp-btn"
-     href="https://wa.me/919422590166"
-     target="_blank"
-     rel="noopener noreferrer"
-     aria-label="Chat with Disha Infotech on WhatsApp">
+  </nav>
+
+  <!-- Floating Buttons -->
+  <a
+    class="whatsapp-btn"
+    href="https://wa.me/919422590166"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp">
+
     <i class="fab fa-whatsapp"></i>
+
   </a>
 
-  <button id="topBtn" aria-label="Scroll to top">
+  <button
+    id="topBtn"
+    type="button"
+    aria-label="Scroll to Top">
+
     <i class="fa-solid fa-arrow-up"></i>
+
   </button>
 
-<!-- ==================== HERO ==================== -->
+  <main>
 
-<main>
-  <section class="hero">
-    <div class="hero-glow hero-glow-one"></div>
-    <div class="hero-glow hero-glow-two"></div>
-    <div class="hero-grid"></div>
+    <!-- ==================== HERO ==================== -->
 
-<div class="container hero-layout">
-  <div class="hero-copy">
+    <section class="hero">
 
-    <h1>
-      Technology that moves
-      <span>your business forward.</span>
-    </h1>
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="hero-grid"></div>
 
-    <p class="hero-description">
-      Disha Infotech Solutions is a growing technology company backed by
-      experienced senior professionals. We help businesses turn ideas,
-      challenges and opportunities into practical digital solutions.
-    </p>
+      <div class="container hero-layout">
 
-    <div class="hero-actions">
-      <a href="contact.html" class="btn btn-primary">
-        Discuss Your Project
-        <i class="fa-solid fa-arrow-right"></i>
-      </a>
+        <!-- Left -->
+        <div class="hero-copy">
 
-      <a href="services.html" class="btn btn-outline btn-border">
-        Explore Our Services
-        <i class="fa-solid fa-arrow-right"></i>
-      </a>
-    </div>
-  </div>
+          <h1>
+            Professional Website & Software
+            <span>Development Solutions.</span>
+          </h1>
 
-  <div class="hero-visual">
-    <div class="hero-visual-card">
-      <div class="hero-image-shell">
-        <img
-          class="hero-image"
-          src="images/hero.jpg"
-          alt="Illustration of a person working on a laptop with digital elements around them"
-          onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
-        >
-        <div class="hero-image-placeholder" style="display:none;">
-          <i class="fa-solid fa-laptop-code"></i>
-          <span>Hero image missing</span>
+          <p class="hero-description">
+
+            Disha Infotech Solutions is a technology partner specializing in
+            website development, custom software, mobile apps, AI solutions,
+            and professional IT training to help growing businesses succeed.
+
+          </p>
+
+          <div class="hero-actions">
+
+            <a href="contact.html" class="btn btn-primary">
+
+              Discuss Your Project
+
+              <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+            <a href="services.html" class="btn btn-outline">
+
+              Explore Services
+
+              <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+          </div>
+
         </div>
+
+        <!-- Right -->
+
+        <div class="hero-visual">
+
+          <div class="hero-visual-card">
+
+            <div class="hero-image-shell">
+
+              <img
+                src="images/hero.png"
+                class="hero-image"
+                alt="Disha Infotech Solutions">
+
+              <div
+                class="hero-image-placeholder"
+                style="display:none;">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <span>Hero Image</span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
 
-      <!-- <div class="hero-mini-cards">
-        <div class="mini-card">
-          <i class="fa-solid fa-user-tie"></i>
-          <div>
-            <strong>Senior-led team</strong>
-            <span>Experience where it matters</span>
-          </div>
+    </section>
+
+    <!-- ==================== CAPABILITIES ==================== -->
+
+    <section class="capability-section section">
+
+      <div class="container">
+
+        <div class="capability-header">
+
+          <span class="section-kicker">
+            What We Do
+          </span>
+
+          <h2>
+            Practical capabilities for modern businesses.
+          </h2>
+
+          <p>
+
+            We combine experienced leadership with modern technologies to
+            deliver secure, scalable and business-focused digital solutions
+            for startups, SMEs and enterprises.
+
+          </p>
+
         </div>
 
-        <div class="mini-card">
-          <i class="fa-solid fa-layer-group"></i>
-          <div>
-            <strong>One technology partner</strong>
-            <span>From idea to implementation</span>
-          </div>
+        <div class="capability-strip">
+
+          <span>
+            <i class="fa-solid fa-code"></i>
+            Website & Software
+          </span>
+
+          <span>
+            <i class="fa-solid fa-mobile-screen"></i>
+            Mobile Apps
+          </span>
+
+          <span>
+            <i class="fa-solid fa-gears"></i>
+            Business Automation
+          </span>
+
+          <span>
+            <i class="fa-solid fa-graduation-cap"></i>
+            IT Training
+          </span>
+
+          <span>
+            <i class="fa-solid fa-chart-line"></i>
+            Business Growth
+          </span>
+
         </div>
-      </div> -->
-    </div>
-  </div>
-</div>
 
-  </section>
-<section class="capability-section section">
-  <div class="container">
-    <div class="capability-header">
+      </div>
 
-  <h2>Practical capabilities for modern businesses.</h2>
-  <p>
-    We help organizations build better digital products, improve operations,
-    strengthen infrastructure, and create meaningful growth through technology.
-  </p>
-</div>
-
-<div class="capability-strip">
-  <span><i class="fa-solid fa-code"></i> Build digital products</span>
-  <span><i class="fa-solid fa-gears"></i> Automate operations</span>
-  <span><i class="fa-solid fa-cloud"></i> Modernize infrastructure</span>
-  <span><i class="fa-solid fa-shield-halved"></i> Improve security</span>
-  <span><i class="fa-solid fa-chart-line"></i> Enable growth</span>
-</div>
-<br>
-  </div>
-</section>
+    </section>
 
 <!-- ==================== SERVICES ==================== -->
 
@@ -208,13 +286,13 @@
   <a href="services.html" class="service-card">
     <div class="service-card-top">
       <span class="service-index">02</span>
-      <i class="fa-solid fa-cloud"></i>
+      <i class="fa-solid fa-mobile-screen"></i>
     </div>
 
-    <h3>Cloud &amp; IT Infrastructure</h3>
+    <h3>Mobile App Development</h3>
     <p>
-      Cloud setup, migration, hosting, backup, Microsoft 365,
-      Google Workspace and infrastructure support.
+      Native and cross-platform mobile applications designed to provide seamless
+      user experiences on both iOS and Android.
     </p>
 
     <span class="service-link">
@@ -242,13 +320,13 @@
   <a href="services.html" class="service-card">
     <div class="service-card-top">
       <span class="service-index">04</span>
-      <i class="fa-solid fa-shield-halved"></i>
+      <i class="fa-solid fa-bullseye"></i>
     </div>
 
-    <h3>Cybersecurity</h3>
+    <h3>Digital Marketing</h3>
     <p>
-      Security assessment, endpoint protection, network security,
-      data protection and security best practices.
+      SEO, social media marketing, branding and digital
+      experiences designed to support business growth.
     </p>
 
     <span class="service-link">
@@ -259,13 +337,13 @@
   <a href="services.html" class="service-card">
     <div class="service-card-top">
       <span class="service-index">05</span>
-      <i class="fa-solid fa-bullseye"></i>
+      <i class="fa-solid fa-network-wired"></i>
     </div>
 
-    <h3>Digital Growth</h3>
+    <h3>ERP &amp; CRM Solutions</h3>
     <p>
-      Websites, SEO, digital marketing, branding and digital
-      experiences designed to support business growth.
+      Custom business software designed to streamline your operations,
+      manage customer relationships, and handle resources efficiently.
     </p>
 
     <span class="service-link">
@@ -468,14 +546,14 @@
           <article class="team-card">
 
             <div class="member-image">
-              <img src="images/vector.png"
-                   alt="Roshan Waze"
+              <img src="images/team/ritu_waze.png"
+                   alt="Ritu Waze"
                    onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
             </div>
 
             <div class="member-content">
-              <span class="member-role">Chief Executive Officer</span>
-              <h3>Roshan Waze</h3>
+              <span class="member-role">Managing Director</span>
+              <h3>Ritu Waze</h3>
               <p>
                 Drives the company's vision, strategic direction and
                 long-term growth.
@@ -487,17 +565,17 @@
           <article class="team-card">
 
             <div class="member-image">
-              <img src="images/team/piyush-mishra.png"
-                   alt="Piyush Mishra"
+              <img src="images/team/sushil_waze.png"
+                   alt="Sushil Waze"
                    onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
             </div>
 
             <div class="member-content">
-              <span class="member-role">IT & Operations Head</span>
-              <h3>Piyush Mishra</h3>
+              <span class="member-role">Project Coordinator</span>
+              <h3>Sushil Waze</h3>
               <p>
-                Leads technology delivery, operations and execution across
-                digital initiatives.
+                Oversees project execution, ensuring quality, timelines
+                and client satisfaction.
               </p>
             </div>
 
@@ -506,17 +584,16 @@
           <article class="team-card">
 
             <div class="member-image">
-              <img src="images/team/makarand_madyaswar.png"
-                   alt="Makarand Madyaswar"
+              <img src="images/team/aman_gupta.jpeg"
+                   alt="Aman Gupta"
                    onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
             </div>
 
             <div class="member-content">
-              <span class="member-role">Business Head & BDM</span>
-              <h3>Makarand Madyaswar</h3>
+              <span class="member-role">Software Developer</span>
+              <h3>Aman Gupta</h3>
               <p>
-                Builds client relationships, partnerships and new business
-                opportunities.
+                Develops and maintains software applications, ensuring code quality and performance.
               </p>
             </div>
 
@@ -595,7 +672,7 @@
     <div class="footer-socials">
       <a href="https://www.linkedin.com/company/dishainfotech.nagpur/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://www.instagram.com/dishainfotech.nagpur/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="mailto:dishainfotech.nagpu@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="mailto:dishainfotech.nagpur@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       <a href="https://wa.me/919422590166" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
     </div>
   </div>
@@ -614,13 +691,15 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms & Condition</a>
     <a href="disclaimer.html">Disclaimer</a>
+    <a href="refund-cancellation.html">Refund & Cancellation</a>
+    <a href="shipping-delivery.html">Shipping & Delivery</a>
   </div>
 
   <div class="footer-column">
     <h3>Get in touch</h3>
-    <a href="mailto:dishainfotech.nagpu@gmail.com">dishainfotech.nagpu@gmail.com</a>
+    <a href="mailto:dishainfotech.nagpur@gmail.com">dishainfotech.nagpur@gmail.com</a>
     <a href="tel:+919422590166">+91 94225 90166</a>
-    <span>Ramna Maruti Mandir Road, Nagpur</span>
+    <span>Ramna Maruti Mandir Road, Pawansut Nagar, Nagpur - 440009</span>
   </div>
 
 </div>

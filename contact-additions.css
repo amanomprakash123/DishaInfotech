@@ -10,8 +10,8 @@
   padding: 105px 0 90px;
   color: var(--white);
   background:
-    radial-gradient(circle at 80% 20%, rgba(36, 99, 255, .25), transparent 32%),
-    linear-gradient(135deg, #07111f 0%, #0b1d35 100%);
+    radial-gradient(circle at 80% 20%, rgba(109, 40, 217, .25), transparent 32%),
+    linear-gradient(135deg, #0b0d14 0%, #1a1330 100%);
 }
 
 .contact-hero-glow {
@@ -26,7 +26,7 @@
   height: 360px;
   top: -170px;
   right: 10%;
-  background: rgba(24, 198, 216, .12);
+  background: rgba(167, 139, 250, .12);
 }
 
 .contact-hero-glow-two {
@@ -34,7 +34,7 @@
   height: 300px;
   bottom: -180px;
   left: 8%;
-  background: rgba(36, 99, 255, .15);
+  background: rgba(109, 40, 217, .15);
 }
 
 .contact-hero-grid {
@@ -68,8 +68,8 @@
   margin-bottom: 22px;
   padding: 9px 13px;
   color: var(--cyan);
-  background: rgba(24, 198, 216, .08);
-  border: 1px solid rgba(24, 198, 216, .18);
+  background: rgba(167, 139, 250, .08);
+  border: 1px solid rgba(167, 139, 250, .18);
   border-radius: 999px;
   font-size: .76rem;
   font-weight: 800;
@@ -82,7 +82,7 @@
   height: 7px;
   border-radius: 50%;
   background: var(--cyan);
-  box-shadow: 0 0 0 5px rgba(24, 198, 216, .12);
+  box-shadow: 0 0 0 5px rgba(167, 139, 250, .12);
 }
 
 .contact-hero h1 {
@@ -186,7 +186,7 @@
   display: grid;
   place-items: center;
   color: var(--cyan);
-  background: rgba(24,198,216,.10);
+  background: rgba(167,139,250,.10);
   border-radius: 13px;
 }
 
@@ -263,7 +263,7 @@
 
 .contact-info-card-primary {
   color: var(--white);
-  background: linear-gradient(145deg, #0a1b31, #102f58);
+  background: linear-gradient(145deg, #1a1330, #2c1a52);
   border-color: transparent;
 }
 
@@ -274,13 +274,13 @@
   display: grid;
   place-items: center;
   color: var(--blue);
-  background: rgba(36,99,255,.08);
+  background: rgba(109,40,217,.08);
   border-radius: 14px;
 }
 
 .contact-info-card-primary .contact-info-icon {
   color: var(--cyan);
-  background: rgba(24,198,216,.10);
+  background: rgba(167,139,250,.10);
 }
 
 .contact-info-card span {
@@ -318,8 +318,8 @@
   gap: 13px;
   padding: 20px;
   color: var(--muted);
-  background: rgba(36,99,255,.045);
-  border: 1px solid rgba(36,99,255,.10);
+  background: rgba(109,40,217,.045);
+  border: 1px solid rgba(109,40,217,.10);
   border-radius: 18px;
 }
 
@@ -407,7 +407,7 @@
 .contact-field select:focus,
 .contact-field textarea:focus {
   border-color: var(--blue);
-  box-shadow: 0 0 0 4px rgba(36,99,255,.08);
+  box-shadow: 0 0 0 4px rgba(109,40,217,.08);
 }
 
 .contact-submit {
@@ -434,8 +434,8 @@
   padding: 52px 60px;
   color: var(--white);
   background:
-    radial-gradient(circle at 85% 20%, rgba(24,198,216,.20), transparent 30%),
-    linear-gradient(135deg, #0a1b31, #102f58);
+    radial-gradient(circle at 85% 20%, rgba(167,139,250,.20), transparent 30%),
+    linear-gradient(135deg, #1a1330, #2c1a52);
   border-radius: 28px;
 }
 
