@@ -1,7 +1,7 @@
 <?php
 return [
-    'razorpay_key_id'     => 'rzp_live_XXXXXXXXXXXXXX',
-    'razorpay_key_secret' => 'XXXXXXXXXXXXXXXXXXXXXXXX',
+    'razorpay_key_id'     => 'rzp_live_TMx384cUcmj6Sm',
+    'razorpay_key_secret' => '3TQle8WBnj4YU0N56W1POP3e',
     'admin_email'         => 'dishainfotech.nagpur@gmail.com',
     'from_email'          => 'no-reply@dishainfotech.solutions',
     'plans' => [
